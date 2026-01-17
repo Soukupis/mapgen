@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: maie
+Version: 0.1.0
+Summary: MAIE - AI in games
+Author-email: Václav Alt <alt.vaclav@gmail.com>
+License: GNU GPLv3
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: GNU GPLv3
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: matplotlib
+Requires-Dist: numpy
+Requires-Dist: pygame
+Requires-Dist: scipy
+Provides-Extra: dev
+Requires-Dist: build; extra == "dev"

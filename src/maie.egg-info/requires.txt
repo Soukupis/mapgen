@@ -1,0 +1,7 @@
+matplotlib
+numpy
+pygame
+scipy
+
+[dev]
+build
